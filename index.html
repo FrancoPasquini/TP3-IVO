@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>api Rick and Morty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="filtros">
+        <input type="search" id="searchInput" placeholder="Buscar por nombre">
+
+        <select id="filtroEstado">
+            <option value="">Todos los estados</option>
+            <option value="Alive">Alive</option>
+            <option value="Dead">Dead</option>
+            <option value="unknown">Unknown</option>
+        </select>
+
+        <select id="filtroEspecie"></select>
+    </header>
+
+    <main class="mainContainer" id="mainContainer">
+        <!-- Contenido dinámico -->
+    </main>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>

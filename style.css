@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #1b1b2f;
+    color: white;
+}
+
+.mainContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: rgb(204, 0, 255);
+    width: 220px;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid rgb(0, 140, 255);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
